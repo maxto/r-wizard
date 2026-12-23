@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "maxto"
+  },
+  "description": "A specialist in R programming, Data Science, Multivariate Statistics, Machine Learning, and AI/LLM Integration providing accurate and useful guidance.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "skills"
+        ],
+        "category": "Developer Tools",
+        "composerIcon": "./assets/gpt-icon.png",
+        "defaultPrompt": [
+          "What can you help me with?",
+          "How can I integrate LLMs into my R workflow with packages like ellmer or chattr?",
+          "What are the best practices for writing efficient and maintainable R code?"
+        ],
+        "developerName": "maxto",
+        "displayName": "R Wizard",
+        "logo": "./assets/gpt-icon.png",
+        "longDescription": "A specialist in R programming, Data Science, Multivariate Statistics, Machine Learning, and AI/LLM Integration providing accurate and useful guidance.",
+        "shortDescription": "A specialist in R programming, Data Science, Multivariate Statistics, Machine Learning, and AI/LLM Integration providing accurate and useful guidance."
+      }
+    }
+  },
+  "name": "gpt-8514da3d80268e772c5bb8048f66749b",
+  "version": "0.61.1+bundle.bea858fd936597d807af3d2400da7ab8"
+}
