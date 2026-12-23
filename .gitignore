@@ -8,6 +8,9 @@ Thumbs.db
 ehthumbs.db
 desktop.ini
 
+# Local secrets
+.env
+
 # Local notes and agent files
 HANDOFF.md
 LOG.md

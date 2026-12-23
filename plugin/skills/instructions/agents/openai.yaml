@@ -1,4 +1,4 @@
 interface:
   default_prompt: What can you help me with?
   display_name: R Wizard
-  short_description: A specialist in R programming, Data Science, Multivariate Statis
+  short_description: R programming, data science, statistics and AI/LLM guidance

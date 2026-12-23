@@ -10,7 +10,9 @@ R Wizard is a ChatGPT plugin for R programming, data science, multivariate stati
 
 - Explains advanced R concepts with practical examples, debugs errors step by step and optimizes slow or hard-to-read code.
 - Helps build Shiny applications, from concept through deployment.
-- Guides LLM integration in R with packages such as ellmer, tidyllm, ollamar, chattr, gptstudio, ragnar and mcpr, with attention to API key management, cost and privacy.
+- Recommends established packages for statistics and machine learning, by task: for example lme4 and glmmTMB for mixed models, FactoMineR and factoextra for multivariate analysis, tidymodels for machine learning, forecast and fable for time series.
+- Guides LLM integration in R with packages such as ellmer, ragnar, vitals, mcptools, btw, shinychat and ollamar, with attention to API key management, cost and privacy.
+- When web search is available, checks current package documentation before recommending functions.
 - Reviews R code and suggests changes that follow the tidyverse style guide, which is bundled with the plugin.
 - Recommends current practices: renv for reproducible environments, data.table and arrow for large data, Quarto for reports, testthat for testing and roxygen2 for documentation.
 - Writes well-commented code by default, and concise, namespaced code when you ask for an optimized version.
@@ -26,10 +28,17 @@ R Wizard is a ChatGPT plugin for R programming, data science, multivariate stati
 
 Use only the file named `R-Wizard-plugin.zip` attached to the [latest release](https://github.com/maxto/r-wizard/releases/latest). The "Code > Download ZIP" button and the "Source code (zip)" and "Source code (tar.gz)" files that GitHub adds to every release contain the repository, not the installable package.
 
+## Updating
+
+An installed copy does not update automatically. To install a new version:
+
+1. In ChatGPT, open Settings, go to Plugins and select R Wizard.
+2. Delete the plugin. Removing or disconnecting it is not enough: ChatGPT does not accept a new plugin with the same name while the old one exists.
+3. Follow the install steps above with the latest `R-Wizard-plugin.zip`.
+
 ## Notes
 
 - Plugin availability and ZIP import may depend on your ChatGPT plan, workspace and region.
-- An installed copy does not update automatically. For a new version, download the latest release and import it again.
 
 ## Example prompts
 

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "author": {
-    "name": "maxto"
+    "name": "Max Todaro"
   },
   "description": "A specialist in R programming, Data Science, Multivariate Statistics, Machine Learning, and AI/LLM Integration providing accurate and useful guidance.",
   "extensions": {
@@ -14,10 +14,10 @@
         "composerIcon": "./assets/gpt-icon.png",
         "defaultPrompt": [
           "What can you help me with?",
-          "How can I integrate LLMs into my R workflow with packages like ellmer or chattr?",
+          "How can I integrate LLMs into my R workflow with packages like ellmer or ragnar?",
           "What are the best practices for writing efficient and maintainable R code?"
         ],
-        "developerName": "maxto",
+        "developerName": "Max Todaro",
         "displayName": "R Wizard",
         "logo": "./assets/gpt-icon.png",
         "longDescription": "A specialist in R programming, Data Science, Multivariate Statistics, Machine Learning, and AI/LLM Integration providing accurate and useful guidance.",
