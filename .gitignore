@@ -7,3 +7,10 @@
 Thumbs.db
 ehthumbs.db
 desktop.ini
+
+# Local notes and agent files
+HANDOFF.md
+LOG.md
+AGENTS.md
+CLAUDE.md
+.claude/
