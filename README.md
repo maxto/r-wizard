@@ -21,7 +21,8 @@ R Wizard is a ChatGPT plugin for R programming, data science, multivariate stati
 1. Download [R-Wizard-plugin.zip](https://github.com/maxto/r-wizard/releases/latest/download/R-Wizard-plugin.zip) and do not extract it.
 2. Open ChatGPT in a web browser and go to Plugins.
 3. Select "Add ZIP file" and choose the file.
-4. Start a new chat and select R Wizard.
+4. On the R Wizard page, select "Connect".
+5. Select "Try in chat", or type @ in any new chat and choose R Wizard.
 
 Use only the file named `R-Wizard-plugin.zip` attached to the [latest release](https://github.com/maxto/r-wizard/releases/latest). The "Code > Download ZIP" button and the "Source code (zip)" and "Source code (tar.gz)" files that GitHub adds to every release contain the repository, not the installable package.
 
