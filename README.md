@@ -1,5 +1,9 @@
 # R Wizard
 
+<p align="center">
+  <img src="plugin/assets/gpt-icon.png" alt="R Wizard logo: a red letter R over a pattern of lines and code" width="200">
+</p>
+
 R Wizard is a ChatGPT plugin for R programming, data science, multivariate statistics, machine learning and LLM integration in R. It started as a custom GPT. Since OpenAI replaced custom GPTs with plugins, R Wizard is published here as a plugin package that you can import into ChatGPT yourself.
 
 ## What it does
